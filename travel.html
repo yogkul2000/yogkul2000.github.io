@@ -1,0 +1,480 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1CMMEBQQSJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1CMMEBQQSJ');
+</script>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Travel | Yogesh Kulkarni</title>
+    <meta name="author" content="Yogesh Kulkarni">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+
+    <style>
+        body {
+            margin: 0;
+            background: #fafafa;
+        }
+
+        .page {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            background: #ffffff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        .back {
+            font-size: 13px;
+        }
+
+        .intro {
+            color: #555;
+            margin: 8px 0 0;
+        }
+
+        .trip {
+            margin-top: 32px;
+        }
+
+        .trip-title {
+            color: #333;
+            font-size: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #eee;
+            margin: 0 0 16px;
+        }
+
+        .trip-title span {
+            color: #999;
+            font-weight: 400;
+            text-transform: none;
+            letter-spacing: 0;
+            margin-left: 6px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .grid figure {
+            margin: 0;
+        }
+
+        .grid button {
+            display: block;
+            width: 100%;
+            padding: 0;
+            border: 0;
+            background: none;
+            cursor: zoom-in;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .grid button:focus-visible {
+            outline: 2px solid #1772d0;
+            outline-offset: 3px;
+        }
+
+        .grid img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .grid button:hover img {
+            transform: scale(1.03);
+        }
+
+        .grid figcaption {
+            margin-top: 8px;
+            font-size: 13px;
+            color: #333;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: small;
+            color: #666;
+            margin-top: 40px;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            border: 0;
+            padding: 0;
+            background: transparent;
+            max-width: 100vw;
+            max-height: 100vh;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .lightbox::backdrop {
+            background: rgba(0,0,0,0.9);
+        }
+
+        .lightbox-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            box-sizing: border-box;
+            padding: 48px 64px 24px;
+        }
+
+        .lightbox img {
+            max-width: 100%;
+            max-height: calc(100vh - 120px);
+            border-radius: 4px;
+        }
+
+        .lightbox p {
+            color: #ddd;
+            margin: 14px 0 0;
+            text-align: center;
+        }
+
+        .lightbox button {
+            position: absolute;
+            background: none;
+            border: 0;
+            color: #eee;
+            font-size: 40px;
+            line-height: 1;
+            cursor: pointer;
+            padding: 12px;
+            font-family: 'Lato', Verdana, Helvetica, sans-serif;
+        }
+
+        .lightbox button:hover {
+            color: #f09228;
+        }
+
+        .lb-close { top: 8px; right: 16px; }
+        .lb-prev { left: 8px; top: 50%; transform: translateY(-50%); }
+        .lb-next { right: 8px; top: 50%; transform: translateY(-50%); }
+
+        @media screen and (max-width: 768px) {
+            .page {
+                padding: 20px 16px;
+                border-radius: 0;
+                box-shadow: none;
+            }
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            .lightbox-inner {
+                padding: 48px 8px 24px;
+            }
+            .lb-prev, .lb-next {
+                top: auto;
+                bottom: 8px;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+  <div class="page">
+    <a class="back" href="index.html">&larr; Yogesh Kulkarni</a>
+    <p class="name">Travel</p>
+    <p class="intro">A few places I've been lucky enough to visit, mostly on the way to conferences.</p>
+
+    <!-- trips:start -->
+    <section class="trip">
+      <h3 class="trip-title">Scandinavia &amp; Finland <span>ECCV 2026 &middot; September 2026</span></h3>
+      <div class="grid">
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s259-presenting-egovita-at-eccv-2026.jpg"><img src="images/travel/scandinavia_finland/s259-presenting-egovita-at-eccv-2026-thumb.jpg" width="720" height="540" loading="lazy" alt="Presenting EgoVITA at ECCV 2026, Malm&ouml;"></button>
+          <figcaption>Presenting EgoVITA at ECCV 2026, Malm&ouml;</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s071-malmo-city-hall.jpg"><img src="images/travel/scandinavia_finland/s071-malmo-city-hall-thumb.jpg" width="720" height="540" loading="lazy" alt="Malm&ouml; City Hall"></button>
+          <figcaption>Malm&ouml; City Hall</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s162-christiansborg-palace-copenhagen.jpg"><img src="images/travel/scandinavia_finland/s162-christiansborg-palace-copenhagen-thumb.jpg" width="720" height="540" loading="lazy" alt="Christiansborg Palace, Copenhagen"></button>
+          <figcaption>Christiansborg Palace, Copenhagen</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s119-colourful-street-copenhagen.jpg"><img src="images/travel/scandinavia_finland/s119-colourful-street-copenhagen-thumb.jpg" width="540" height="720" loading="lazy" alt="Colourful street, Copenhagen"></button>
+          <figcaption>Colourful street, Copenhagen</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s180-nyhavn-copenhagen.jpg"><img src="images/travel/scandinavia_finland/s180-nyhavn-copenhagen-thumb.jpg" width="720" height="540" loading="lazy" alt="Nyhavn, Copenhagen"></button>
+          <figcaption>Nyhavn, Copenhagen</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s211-langelinie-marina-copenhagen.jpg"><img src="images/travel/scandinavia_finland/s211-langelinie-marina-copenhagen-thumb.jpg" width="720" height="540" loading="lazy" alt="Langelinie marina, Copenhagen"></button>
+          <figcaption>Langelinie marina, Copenhagen</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s196-st-alban-s-church-from.jpg"><img src="images/travel/scandinavia_finland/s196-st-alban-s-church-from-thumb.jpg" width="720" height="540" loading="lazy" alt="St. Alban's Church from Kastellet, Copenhagen"></button>
+          <figcaption>St. Alban's Church from Kastellet, Copenhagen</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s192-frederik-s-church-marble-church.jpg"><img src="images/travel/scandinavia_finland/s192-frederik-s-church-marble-church-thumb.jpg" width="540" height="720" loading="lazy" alt="Frederik's Church (Marble Church), Copenhagen"></button>
+          <figcaption>Frederik's Church (Marble Church), Copenhagen</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s205-kastellet-windmill-copenhagen.jpg"><img src="images/travel/scandinavia_finland/s205-kastellet-windmill-copenhagen-thumb.jpg" width="540" height="720" loading="lazy" alt="Kastellet windmill, Copenhagen"></button>
+          <figcaption>Kastellet windmill, Copenhagen</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s352-kronborg-castle-helsingr.jpg"><img src="images/travel/scandinavia_finland/s352-kronborg-castle-helsingr-thumb.jpg" width="720" height="540" loading="lazy" alt="Kronborg Castle, Helsing&oslash;r"></button>
+          <figcaption>Kronborg Castle, Helsing&oslash;r</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s312-great-hall-kronborg-castle.jpg"><img src="images/travel/scandinavia_finland/s312-great-hall-kronborg-castle-thumb.jpg" width="540" height="720" loading="lazy" alt="Great Hall, Kronborg Castle"></button>
+          <figcaption>Great Hall, Kronborg Castle</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s413-troms-bridge-norway.jpg"><img src="images/travel/scandinavia_finland/s413-troms-bridge-norway-thumb.jpg" width="720" height="540" loading="lazy" alt="Troms&oslash; Bridge, Norway"></button>
+          <figcaption>Troms&oslash; Bridge, Norway</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s399-troms-harbour.jpg"><img src="images/travel/scandinavia_finland/s399-troms-harbour-thumb.jpg" width="720" height="540" loading="lazy" alt="Troms&oslash; harbour"></button>
+          <figcaption>Troms&oslash; harbour</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s429-northern-lights-near-kilpisjarvi-finland.jpg"><img src="images/travel/scandinavia_finland/s429-northern-lights-near-kilpisjarvi-finland-thumb.jpg" width="720" height="480" loading="lazy" alt="Northern lights near Kilpisj&auml;rvi, Finland"></button>
+          <figcaption>Northern lights near Kilpisj&auml;rvi, Finland</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s554-monteliusvagen-stockholm.jpg"><img src="images/travel/scandinavia_finland/s554-monteliusvagen-stockholm-thumb.jpg" width="720" height="540" loading="lazy" alt="Monteliusv&auml;gen, Stockholm"></button>
+          <figcaption>Monteliusv&auml;gen, Stockholm</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s508-stortorget-gamla-stan-stockholm.jpg"><img src="images/travel/scandinavia_finland/s508-stortorget-gamla-stan-stockholm-thumb.jpg" width="720" height="540" loading="lazy" alt="Stortorget, Gamla stan, Stockholm"></button>
+          <figcaption>Stortorget, Gamla stan, Stockholm</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s498-cobbled-street-toward-the-german.jpg"><img src="images/travel/scandinavia_finland/s498-cobbled-street-toward-the-german-thumb.jpg" width="540" height="720" loading="lazy" alt="Cobbled street toward the German Church, Gamla stan"></button>
+          <figcaption>Cobbled street toward the German Church, Gamla stan</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s514-narrow-cobbled-lane-gamla-stan.jpg"><img src="images/travel/scandinavia_finland/s514-narrow-cobbled-lane-gamla-stan-thumb.jpg" width="540" height="720" loading="lazy" alt="Narrow cobbled lane, Gamla stan"></button>
+          <figcaption>Narrow cobbled lane, Gamla stan</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s507-cobbled-street-gamla-stan.jpg"><img src="images/travel/scandinavia_finland/s507-cobbled-street-gamla-stan-thumb.jpg" width="540" height="720" loading="lazy" alt="Cobbled street, Gamla stan"></button>
+          <figcaption>Cobbled street, Gamla stan</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/scandinavia_finland/s612-vasa-museum-stockholm.jpg"><img src="images/travel/scandinavia_finland/s612-vasa-museum-stockholm-thumb.jpg" width="720" height="540" loading="lazy" alt="Vasa Museum, Stockholm"></button>
+          <figcaption>Vasa Museum, Stockholm</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="trip">
+      <h3 class="trip-title">China <span>EMNLP 2025 &middot; November 2025</span></h3>
+      <div class="grid">
+        <figure>
+          <button type="button" data-full="images/travel/china/c030-presenting-videopasta-at-emnlp-2025.jpg"><img src="images/travel/china/c030-presenting-videopasta-at-emnlp-2025-thumb.jpg" width="720" height="540" loading="lazy" alt="Presenting VideoPASTA at EMNLP 2025, Suzhou"></button>
+          <figcaption>Presenting VideoPASTA at EMNLP 2025, Suzhou</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c083-giant-panda-sculpture-suzhou.jpg"><img src="images/travel/china/c083-giant-panda-sculpture-suzhou-thumb.jpg" width="720" height="540" loading="lazy" alt="Giant panda sculpture, Suzhou"></button>
+          <figcaption>Giant panda sculpture, Suzhou</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c095-suzhou-ferris-wheel-jinji-lake.jpg"><img src="images/travel/china/c095-suzhou-ferris-wheel-jinji-lake-thumb.jpg" width="720" height="540" loading="lazy" alt="Suzhou Ferris Wheel, Jinji Lake"></button>
+          <figcaption>Suzhou Ferris Wheel, Jinji Lake</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c041-gate-of-the-orient-from.jpg"><img src="images/travel/china/c041-gate-of-the-orient-from-thumb.jpg" width="540" height="720" loading="lazy" alt="Gate of the Orient from the canal, Suzhou"></button>
+          <figcaption>Gate of the Orient from the canal, Suzhou</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c167-huangpu-river-night-cruise-shanghai.jpg"><img src="images/travel/china/c167-huangpu-river-night-cruise-shanghai-thumb.jpg" width="540" height="720" loading="lazy" alt="Huangpu River night cruise, Shanghai"></button>
+          <figcaption>Huangpu River night cruise, Shanghai</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c146-pudong-skyline-at-night-shanghai.jpg"><img src="images/travel/china/c146-pudong-skyline-at-night-shanghai-thumb.jpg" width="720" height="540" loading="lazy" alt="Pudong skyline at night, Shanghai"></button>
+          <figcaption>Pudong skyline at night, Shanghai</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c211-pudong-skyline-from-the-bund.jpg"><img src="images/travel/china/c211-pudong-skyline-from-the-bund-thumb.jpg" width="720" height="540" loading="lazy" alt="Pudong skyline from the Bund, Shanghai"></button>
+          <figcaption>Pudong skyline from the Bund, Shanghai</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c209-hsbc-building-and-custom-house.jpg"><img src="images/travel/china/c209-hsbc-building-and-custom-house-thumb.jpg" width="720" height="540" loading="lazy" alt="HSBC Building and Custom House, the Bund"></button>
+          <figcaption>HSBC Building and Custom House, the Bund</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c152-shanghai-tower-lujiazui.jpg"><img src="images/travel/china/c152-shanghai-tower-lujiazui-thumb.jpg" width="540" height="720" loading="lazy" alt="Shanghai Tower, Lujiazui"></button>
+          <figcaption>Shanghai Tower, Lujiazui</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c232-lujiazui-from-the-top-of.jpg"><img src="images/travel/china/c232-lujiazui-from-the-top-of-thumb.jpg" width="540" height="720" loading="lazy" alt="Lujiazui from the Top of Shanghai"></button>
+          <figcaption>Lujiazui from the Top of Shanghai</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c154-nanpu-bridge-huangpu-river.jpg"><img src="images/travel/china/c154-nanpu-bridge-huangpu-river-thumb.jpg" width="720" height="540" loading="lazy" alt="Nanpu Bridge, Huangpu River"></button>
+          <figcaption>Nanpu Bridge, Huangpu River</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c171-high-speed-train-shanghai-railway.jpg"><img src="images/travel/china/c171-high-speed-train-shanghai-railway-thumb.jpg" width="540" height="720" loading="lazy" alt="High-speed train, Shanghai Railway Station"></button>
+          <figcaption>High-speed train, Shanghai Railway Station</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c189-pavilion-in-yu-garden-shanghai.jpg"><img src="images/travel/china/c189-pavilion-in-yu-garden-shanghai-thumb.jpg" width="720" height="540" loading="lazy" alt="Pavilion in Yu Garden, Shanghai"></button>
+          <figcaption>Pavilion in Yu Garden, Shanghai</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c202-yuyuan-bazaar-shanghai.jpg"><img src="images/travel/china/c202-yuyuan-bazaar-shanghai-thumb.jpg" width="540" height="720" loading="lazy" alt="Yuyuan Bazaar, Shanghai"></button>
+          <figcaption>Yuyuan Bazaar, Shanghai</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/china/c124-giant-panda-shanghai-wild-animal.jpg"><img src="images/travel/china/c124-giant-panda-shanghai-wild-animal-thumb.jpg" width="540" height="720" loading="lazy" alt="Giant panda, Shanghai Wild Animal Park"></button>
+          <figcaption>Giant panda, Shanghai Wild Animal Park</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="trip">
+      <h3 class="trip-title">Canada <span>COLM 2025 &middot; October 2025</span></h3>
+      <div class="grid">
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m029-presenting-videosavi-at-colm-2025.jpg"><img src="images/travel/montreal/m029-presenting-videosavi-at-colm-2025-thumb.jpg" width="720" height="563" loading="lazy" alt="Presenting VideoSAVi at COLM 2025, Montr&eacute;al"></button>
+          <figcaption>Presenting VideoSAVi at COLM 2025, Montr&eacute;al</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m053-colm-2025-palais-des-congres.jpg"><img src="images/travel/montreal/m053-colm-2025-palais-des-congres-thumb.jpg" width="617" height="720" loading="lazy" alt="COLM 2025, Palais des congr&egrave;s"></button>
+          <figcaption>COLM 2025, Palais des congr&egrave;s</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m019-palais-des-congres-montreal.jpg"><img src="images/travel/montreal/m019-palais-des-congres-montreal-thumb.jpg" width="720" height="540" loading="lazy" alt="Palais des congr&egrave;s, Montr&eacute;al"></button>
+          <figcaption>Palais des congr&egrave;s, Montr&eacute;al</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m014-arts-building-mcgill-university.jpg"><img src="images/travel/montreal/m014-arts-building-mcgill-university-thumb.jpg" width="720" height="540" loading="lazy" alt="Arts Building, McGill University"></button>
+          <figcaption>Arts Building, McGill University</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m003-beaver-lake-mount-royal.jpg"><img src="images/travel/montreal/m003-beaver-lake-mount-royal-thumb.jpg" width="720" height="605" loading="lazy" alt="Beaver Lake, Mount Royal"></button>
+          <figcaption>Beaver Lake, Mount Royal</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m102-kondiaronk-lookout-mount-royal.jpg"><img src="images/travel/montreal/m102-kondiaronk-lookout-mount-royal-thumb.jpg" width="720" height="540" loading="lazy" alt="Kondiaronk Lookout, Mount Royal"></button>
+          <figcaption>Kondiaronk Lookout, Mount Royal</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m108-autumn-on-mount-royal.jpg"><img src="images/travel/montreal/m108-autumn-on-mount-royal-thumb.jpg" width="540" height="720" loading="lazy" alt="Autumn on Mount Royal"></button>
+          <figcaption>Autumn on Mount Royal</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m153-saint-joseph-s-oratory-montreal.jpg"><img src="images/travel/montreal/m153-saint-joseph-s-oratory-montreal-thumb.jpg" width="540" height="720" loading="lazy" alt="Saint Joseph's Oratory, Montr&eacute;al"></button>
+          <figcaption>Saint Joseph's Oratory, Montr&eacute;al</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m062-old-port-montreal.jpg"><img src="images/travel/montreal/m062-old-port-montreal-thumb.jpg" width="720" height="540" loading="lazy" alt="Old Port, Montr&eacute;al"></button>
+          <figcaption>Old Port, Montr&eacute;al</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m135-la-grande-roue-old-port.jpg"><img src="images/travel/montreal/m135-la-grande-roue-old-port-thumb.jpg" width="540" height="720" loading="lazy" alt="La Grande Roue, Old Port"></button>
+          <figcaption>La Grande Roue, Old Port</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m133-bonsecours-market-old-montreal.jpg"><img src="images/travel/montreal/m133-bonsecours-market-old-montreal-thumb.jpg" width="540" height="720" loading="lazy" alt="Bonsecours Market, Old Montr&eacute;al"></button>
+          <figcaption>Bonsecours Market, Old Montr&eacute;al</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m137-clock-tower-old-port.jpg"><img src="images/travel/montreal/m137-clock-tower-old-port-thumb.jpg" width="540" height="720" loading="lazy" alt="Clock Tower, Old Port"></button>
+          <figcaption>Clock Tower, Old Port</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m123-notre-dame-basilica-montreal.jpg"><img src="images/travel/montreal/m123-notre-dame-basilica-montreal-thumb.jpg" width="720" height="540" loading="lazy" alt="Notre-Dame Basilica, Montr&eacute;al"></button>
+          <figcaption>Notre-Dame Basilica, Montr&eacute;al</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m145-montreal-city-hall.jpg"><img src="images/travel/montreal/m145-montreal-city-hall-thumb.jpg" width="540" height="720" loading="lazy" alt="Montr&eacute;al City Hall"></button>
+          <figcaption>Montr&eacute;al City Hall</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="images/travel/montreal/m076-jean-talon-market-montreal.jpg"><img src="images/travel/montreal/m076-jean-talon-market-montreal-thumb.jpg" width="540" height="720" loading="lazy" alt="Jean-Talon Market, Montr&eacute;al"></button>
+          <figcaption>Jean-Talon Market, Montr&eacute;al</figcaption>
+        </figure>
+      </div>
+    </section>
+    <!-- trips:end -->
+
+    <p class="footer">
+      Website's <a href="https://github.com/jonbarron/jonbarron_website">original source code</a>
+    </p>
+  </div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <div class="lightbox-inner">
+      <img id="lbImage" alt="">
+      <p id="lbCaption"></p>
+    </div>
+    <button type="button" class="lb-close" aria-label="Close">&times;</button>
+    <button type="button" class="lb-prev" aria-label="Previous photo">&lsaquo;</button>
+    <button type="button" class="lb-next" aria-label="Next photo">&rsaquo;</button>
+  </dialog>
+
+  <script>
+    (function () {
+      var items = Array.prototype.slice.call(document.querySelectorAll(".grid button"));
+      var box = document.getElementById("lightbox");
+      var img = document.getElementById("lbImage");
+      var caption = document.getElementById("lbCaption");
+      var current = 0;
+
+      function show(idx) {
+        current = (idx + items.length) % items.length;
+        var btn = items[current];
+        img.src = btn.dataset.full;
+        img.alt = btn.querySelector("img").alt;
+        caption.textContent = btn.parentNode.querySelector("figcaption").textContent;
+      }
+
+      items.forEach(function (btn, idx) {
+        btn.addEventListener("click", function () {
+          show(idx);
+          box.showModal();
+        });
+      });
+
+      box.querySelector(".lb-close").onclick = function () { box.close(); };
+      box.querySelector(".lb-prev").onclick = function () { show(current - 1); };
+      box.querySelector(".lb-next").onclick = function () { show(current + 1); };
+
+      // Clicking the dark area around the photo closes the viewer.
+      box.addEventListener("click", function (e) {
+        if (e.target === box || e.target.classList.contains("lightbox-inner")) box.close();
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (!box.open) return;
+        if (e.key === "ArrowLeft") show(current - 1);
+        if (e.key === "ArrowRight") show(current + 1);
+      });
+
+      box.addEventListener("close", function () { items[current].focus(); });
+    })();
+  </script>
+</body>
+</html>
